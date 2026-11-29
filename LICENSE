@@ -1,0 +1,30 @@
+Workstation Tools — License v1
+
+Copyright © 2026-2036 Yerou. All rights reserved.
+Contact: admin-workstation-tools@alejandro-nicolas.fr
+
+All rights are reserved. No rights are granted by default.
+
+1. Use
+Workstation Tools may be used free of charge for personal or non-commercial purposes, including by associations and non-profit organizations.
+
+2. Copying and redistribution
+Copying and redistribution are permitted without modification, provided that the copyright notice above and this license text are kept.
+
+3. Modification, resale and commercial use
+The following are prohibited without the prior written consent of the copyright holder:
+- any modification of the software, its code or its files;
+- any resale, including integration into a product sold or a service charged for;
+- any commercial use.
+
+4. Reservation against text and data mining and AI training
+The copyright holder expressly reserves all rights against text and data mining (TDM) within the meaning of Directive (EU) 2019/790, and against any use of the software, its code, its documentation or its content to train, evaluate or feed an artificial intelligence model. This reservation applies independently of the copying permitted under section 2.
+
+5. Warranty and liability
+The software is provided "as is", without warranty of any kind, express or implied. The copyright holder is not liable for any direct or indirect damage arising from its use, to the extent permitted by law.
+
+6. Third-party libraries
+Each library and data source remains subject to its own license. The required notices appear in the "Sources and licenses" window of the tool and in docs/THIRD-PARTY-NOTICES.md.
+
+7. Versions
+These terms apply version by version: a copy already distributed remains governed by the terms under which it was provided. Any change of terms results in a new license number.
