@@ -1,0 +1,106 @@
+<p align="center"><a href="../README.md">English</a> · <a href="README.fr.md">Français</a> · <b>Español</b> · <a href="README.ca.md">Català</a></p>
+
+<p align="center">
+  <img src="../logo.png" width="96" alt="Logotipo de Workstation Tools">
+</p>
+
+<h1 align="center">Workstation Tools</h1>
+
+<p align="center"><b>Diagnóstico y reparación de un equipo Windows, con estilo Material Design 3</b><br>
+Versión 2.0.0 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
+  <img src="https://img.shields.io/badge/.NET-10-F16E22?style=flat-square" alt=".NET 10">
+  <img src="https://img.shields.io/badge/WPF-Material%20Design%203-F16E22?style=flat-square" alt="WPF Material Design 3">
+  <img src="https://img.shields.io/badge/idiomas-FR%20%7C%20ES%20%7C%20CA%20%7C%20EN-F16E22?style=flat-square" alt="Idiomas">
+  <img src="https://img.shields.io/badge/derechos-normales-5A4C42?style=flat-square" alt="Derechos normales">
+</p>
+
+---
+
+## 🟠 En resumen
+
+Workstation Tools reúne en una sola ventana lo necesario para diagnosticar y solucionar los problemas de un equipo Windows. El **Panel** muestra el estado del equipo en mosaicos de color: verde cuando todo va bien, amarillo para vigilar, rojo si hay un problema, gris cuando el elemento está apagado. Cada mosaico abre la pestaña detallada correspondiente.
+
+| Mosaico | Qué muestra |
+|---|---|
+| Equipo · Procesador · Memoria | Nombre, versión de Windows, tiempo desde el inicio; carga del procesador y de la memoria en directo |
+| Disco del sistema · Tarjeta gráfica | Espacio libre, comprobación solicitada; tarjeta y versión del controlador |
+| Red · Internet · Windows · Licencia · Seguridad | Adaptador activo, acceso a Internet y latencia; activación y última actualización; firewall, antivirus, BitLocker, TPM |
+| Carga en directo | Curvas del procesador y de la memoria |
+
+Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio de pestaña es inmediato.
+
+## 🎨 Apariencia
+
+<p>
+  <img src="https://img.shields.io/badge/Naranja-F16E22?style=for-the-badge" alt="Naranja">
+  <img src="https://img.shields.io/badge/Verde-44841A?style=for-the-badge" alt="Verde">
+  <img src="https://img.shields.io/badge/Frambuesa-E70052?style=for-the-badge" alt="Frambuesa">
+  <img src="https://img.shields.io/badge/Azul-0B9CDA?style=for-the-badge" alt="Azul">
+</p>
+
+- Cuatro colores principales, cada uno con su logotipo y su icono.
+- Tema claro, oscuro o automático (el de Windows).
+- Francés, español, catalán e inglés.
+- Icono junto al reloj: procesador, memoria y modo gaming en la información sobre herramientas; inicio con Windows opcional, minimizado en el área de notificación.
+
+## 🧰 Funciones
+
+| Pestaña | Función |
+|---|---|
+| **Panel** | Mosaicos de estado y curvas en directo |
+| **Usuarios** | Cuentas locales (administrador, último uso), otras cuentas con perfil, grupos locales identificados por SID |
+| **Licencias** | Licencias de Windows y Office, clave oculta salvo en modo experto; siempre oculta en el informe |
+| **Dispositivos** | Hardware, dispositivos con error al principio de la lista |
+| **Controladores** | Controladores instalados, proveedor, versión y fecha |
+| **Internet** | Adaptadores activos (IP, puerta de enlace, DNS, velocidad, MAC) y prueba de acceso |
+| **Wi-Fi** | Conexión actual y redes visibles (señal, canal, banda, seguridad) |
+| **Red y seguridad** | Firewall, Microsoft Defender u otro antivirus, BitLocker, TPM, arranque seguro, UAC |
+| **Winget** | Aplicaciones instaladas en columnas, búsqueda, instalación, actualización, desinstalación, detención |
+| **Directivas** | Valores de directiva aplicados (registro) |
+| **Registros** | Eventos críticos, errores y advertencias de los últimos 3 días |
+
+**Modo experto** (en las Opciones):
+
+| Pestaña | Función |
+|---|---|
+| **Rendimiento** | Planes y modo de energía, ajustes ocultos de los planes, efectos visuales, procesos que más consumen, prioridad alta, **modo gaming** |
+| **Registro** | Programas de inicio y programas instalados, duplicados y entradas huérfanas (servicios, rutas de aplicaciones, DLL compartidas); limpieza tras una copia `.reg` |
+| **Reparación** | Análisis del disco del sistema (reparación si hay errores), SFC, DISM, punto de restauración comprobado |
+| **Herramientas** | Cachés de Windows (tamaño, limpieza), caché DNS, comparación de dos o tres archivos (WinMerge si está instalado), vaciado de los registros de eventos tras una copia `.evtx`, iconos del Escritorio (guardar, restaurar) |
+
+- **Derechos de administrador bajo demanda**: la herramienta se abre con derechos normales. Las acciones que necesitan más llevan un escudo; con su aprobación, la herramienta se vuelve a abrir como administrador en la misma pestaña.
+- **Acciones de riesgo**: confirmación y luego punto de restauración (ajustable).
+- **Todas las tablas**: copiar una celda, una fila o toda la tabla (clic derecho o Ctrl+C); ordenar por fecha, número o tamaño; mover y redimensionar las columnas.
+- **Informe**: HTML con los colores del tema, abierto al terminar, y libro de Excel, en `C:\ProgramData\Workstation Tools\Rapports`.
+- **Historial de versiones**: página con los colores del tema, desde las Opciones.
+
+### 🧩 Módulos
+
+Archivos `.dll` colocados en la carpeta `Modules`. Un módulo ausente no aparece en ningún sitio. Por ahora no se incluye ningún módulo.
+
+## 📦 Obtener la herramienta
+
+Las versiones estables se publican en las **[Releases de Workstation-Tools-Releases](https://github.com/Yeroushalaim/Workstation-Tools-Releases/releases/latest)**:
+
+- **`Workstation Tools_vX.Y.Z_Setup.exe`**: instala la herramienta en `C:\Program Files\Workstation Tools`, con un acceso directo en el menú Inicio y en el escritorio. Ejecutar el Setup de una versión más reciente la actualiza y conserva los ajustes. Desinstalación desde Configuración › Aplicaciones.
+- **`Workstation Tools_vX.Y.Z.zip`**: versión portable. Descomprimir y ejecutar `Workstation-Tools.exe` (autónomo, sin instalar .NET).
+
+El exe no está firmado: en el primer inicio, Windows puede mostrar «Windows protegió su PC»; haga clic en «Más información» y luego en «Ejecutar de todas formas».
+
+Los ajustes, registros e informes están en `C:\ProgramData\Workstation Tools`, comunes a todas las versiones (en `%LOCALAPPDATA%\Workstation Tools` si no se puede escribir en esa carpeta). Cada versión incluye sus huellas SHA-256. Privacidad: [PRIVACY.md](PRIVACY.md).
+
+
+## 🐶 Maya
+
+El nombre de la versión viene de Maya, la jack russell de Yerou: pequeña, viva e incansable, inspecciona cada rincón de la casa y no deja pasar nada. Justo lo que se espera de una herramienta de diagnóstico.
+
+## 📜 Licencia
+
+Copyright © 2026-2036 Yerou. Todos los derechos reservados. Uso gratuito para uso personal o no comercial, incluidas las asociaciones; copia y redistribución permitidas sin modificación; modificación, reventa y uso comercial prohibidos sin acuerdo escrito; minería de textos y datos y entrenamiento de IA reservados. Texto completo: [LICENSE.es.md](LICENSE.es.md) (Licencia v1) · versión inglesa de referencia: [LICENSE](../LICENSE) · bibliotecas de terceros: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## ☕ Apoyo
+
+<a href="https://buymeacoffee.com/Yerou"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=1A1A1A&labelColor=FFDD00&color=FFDD00" alt="Buy me a coffee"></a>

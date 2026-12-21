@@ -1,0 +1,106 @@
+<p align="center"><a href="../README.md">English</a> · <b>Français</b> · <a href="README.es.md">Español</a> · <a href="README.ca.md">Català</a></p>
+
+<p align="center">
+  <img src="../logo.png" width="96" alt="Logo de Workstation Tools">
+</p>
+
+<h1 align="center">Workstation Tools</h1>
+
+<p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
+Version 2.0.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
+  <img src="https://img.shields.io/badge/.NET-10-F16E22?style=flat-square" alt=".NET 10">
+  <img src="https://img.shields.io/badge/WPF-Material%20Design%203-F16E22?style=flat-square" alt="WPF Material Design 3">
+  <img src="https://img.shields.io/badge/langues-FR%20%7C%20ES%20%7C%20CA%20%7C%20EN-F16E22?style=flat-square" alt="Langues">
+  <img src="https://img.shields.io/badge/droits-normaux-5A4C42?style=flat-square" alt="Droits normaux">
+</p>
+
+---
+
+## 🟠 En bref
+
+Workstation Tools rassemble dans une seule fenêtre ce qu'il faut pour diagnostiquer et dépanner un ordinateur Windows. Le **Tableau de bord** montre l'état du poste en tuiles de couleur : vert quand tout va bien, jaune à surveiller, rouge en cas de problème, gris quand l'élément est éteint. Chaque tuile ouvre l'onglet détaillé correspondant.
+
+| Tuile | Ce qu'elle montre |
+|---|---|
+| Ordinateur · Processeur · Mémoire | Nom, version de Windows, durée depuis le démarrage ; charge du processeur et de la mémoire en direct |
+| Disque système · Carte graphique | Espace libre, vérification demandée ; carte et version du pilote |
+| Réseau · Internet · Windows · Licence · Sécurité | Carte active, accès à Internet et latence ; activation et dernière mise à jour ; pare-feu, antivirus, BitLocker, TPM |
+| Charge en direct | Courbes du processeur et de la mémoire |
+
+Toutes les lectures se font en arrière-plan et restent en mémoire : le changement d'onglet est immédiat.
+
+## 🎨 Apparence
+
+<p>
+  <img src="https://img.shields.io/badge/Orange-F16E22?style=for-the-badge" alt="Orange">
+  <img src="https://img.shields.io/badge/Vert-44841A?style=for-the-badge" alt="Vert">
+  <img src="https://img.shields.io/badge/Framboise-E70052?style=for-the-badge" alt="Framboise">
+  <img src="https://img.shields.io/badge/Bleu-0B9CDA?style=for-the-badge" alt="Bleu">
+</p>
+
+- Quatre couleurs dominantes, chacune avec son logo et son icône.
+- Thème clair, sombre ou automatique (celui de Windows).
+- Français, espagnol, catalan et anglais.
+- Icône près de l'horloge : processeur, mémoire et mode gaming dans l'info-bulle ; démarrage avec Windows possible, réduit dans la zone de notification.
+
+## 🧰 Fonctions
+
+| Onglet | Rôle |
+|---|---|
+| **Tableau de bord** | Tuiles d'état et courbes en direct |
+| **Utilisateurs** | Comptes locaux (administrateur, dernière utilisation), autres comptes avec un profil, groupes locaux désignés par leur SID |
+| **Licences** | Licences Windows et Office, clé masquée sauf en mode expert ; toujours masquée dans le rapport |
+| **Périphériques** | Matériel, périphériques en erreur en tête de liste |
+| **Pilotes** | Pilotes installés, fournisseur, version et date |
+| **Internet** | Cartes actives (IP, passerelle, DNS, vitesse, MAC) et test d'accès |
+| **Wi-Fi** | Connexion actuelle et réseaux visibles (signal, canal, bande, sécurité) |
+| **Réseau et sécurité** | Pare-feu, Microsoft Defender ou autre antivirus, BitLocker, TPM, démarrage sécurisé, UAC |
+| **Winget** | Applications installées en colonnes, recherche, installation, mise à jour, désinstallation, arrêt |
+| **Stratégies** | Valeurs de stratégie appliquées (registre) |
+| **Journaux** | Événements critiques, erreurs et avertissements des 3 derniers jours |
+
+**Mode expert** (dans les Options) :
+
+| Onglet | Rôle |
+|---|---|
+| **Performances** | Plans et mode d'alimentation, réglages masqués des plans, effets visuels, processus les plus gourmands, priorité haute, **mode gaming** |
+| **Registre** | Programmes au démarrage et programmes installés, doublons et entrées orphelines (services, chemins d'application, DLL partagées) ; nettoyage après une sauvegarde `.reg` |
+| **Réparation** | Analyse du disque système (réparation si des erreurs sont trouvées), SFC, DISM, point de restauration vérifié |
+| **Outils** | Caches de Windows (taille, nettoyage), cache DNS, comparaison de deux ou trois fichiers (WinMerge s'il est installé), vidage des journaux après une sauvegarde `.evtx`, icônes du Bureau (sauvegarder, restaurer) |
+
+- **Droits administrateur à la demande** : l'outil s'ouvre avec les droits normaux. Les actions qui en demandent plus portent un bouclier ; après votre accord, l'outil se rouvre en administrateur sur le même onglet.
+- **Actions à risque** : confirmation, puis point de restauration (réglable).
+- **Tous les tableaux** : copier une cellule, une ligne ou tout le tableau (clic droit ou Ctrl+C) ; trier par date, nombre ou taille ; déplacer et redimensionner les colonnes.
+- **Rapport** : HTML aux couleurs du thème, ouvert à la fin, et classeur Excel, dans `C:\ProgramData\Workstation Tools\Rapports`.
+- **Historique des versions** : page aux couleurs du thème, depuis les Options.
+
+### 🧩 Modules
+
+Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. Aucun module n'est livré pour l'instant.
+
+## 📦 Obtenir l'outil
+
+Les versions stables sont publiées dans les **[Releases de Workstation-Tools-Releases](https://github.com/Yeroushalaim/Workstation-Tools-Releases/releases/latest)** :
+
+- **`Workstation Tools_vX.Y.Z_Setup.exe`** : installe l'outil dans `C:\Program Files\Workstation Tools`, avec un raccourci dans le menu Démarrer et sur le Bureau. Lancer le Setup d'une version plus récente met à jour et garde les réglages. Désinstallation depuis Paramètres › Applications.
+- **`Workstation Tools_vX.Y.Z.zip`** : version portable. Décompresser puis lancer `Workstation-Tools.exe` (autonome, sans installation de .NET).
+
+L'exe n'est pas signé : au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur » ; cliquer sur « Informations complémentaires » puis « Exécuter quand même ».
+
+Les réglages, journaux et rapports sont dans `C:\ProgramData\Workstation Tools`, communs à toutes les versions (dans `%LOCALAPPDATA%\Workstation Tools` si ce dossier n'est pas accessible en écriture). Chaque version est accompagnée de ses empreintes SHA-256. Confidentialité : [PRIVACY.md](PRIVACY.md).
+
+
+## 🐶 Maya
+
+Le nom de la version vient de Maya, la jack russell de Yerou : petite, vive et infatigable, elle inspecte chaque recoin de la maison et ne laisse rien passer. Exactement ce qu'on attend d'un outil de dépannage.
+
+## 📜 Licence
+
+Copyright © 2026-2036 Yerou. Tous droits réservés. Usage gratuit pour un usage personnel ou non commercial, y compris par une association ; copie et redistribution autorisées sans modification ; modification, revente et usage commercial interdits sans accord écrit ; fouille de textes et de données et entraînement d'IA réservés. Texte complet : [LICENSE.fr.md](LICENSE.fr.md) (Licence v1) · version anglaise de référence : [LICENSE](../LICENSE) · bibliothèques tierces : [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## ☕ Soutien
+
+<a href="https://buymeacoffee.com/Yerou"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=1A1A1A&labelColor=FFDD00&color=FFDD00" alt="Buy me a coffee"></a>
