@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnosi i reparació d'un equip Windows, amb estil Material Design 3</b><br>
-Versió 2.0.0 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
+Versió 2.4.0 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -54,13 +54,31 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 | **Usuaris** | Comptes locals (administrador, darrer ús), altres comptes amb perfil, grups locals identificats pel SID |
 | **Llicències** | Llicències de Windows i Office, clau oculta excepte en mode expert; sempre oculta a l'informe |
 | **Dispositius** | Maquinari, dispositius amb error al principi de la llista |
-| **Controladors** | Controladors instal·lats, proveïdor, versió i data |
+| **Controladors** | Controladors instal·lats, proveïdor, versió i data; còpia i reinstal·lació |
 | **Internet** | Adaptadors actius (IP, passarel·la, DNS, velocitat, MAC) i prova d'accés |
 | **Wi-Fi** | Connexió actual i xarxes visibles (senyal, canal, banda, seguretat) |
 | **Xarxa i seguretat** | Tallafoc, Microsoft Defender o un altre antivirus, BitLocker, TPM, arrencada segura, UAC |
 | **Winget** | Aplicacions instal·lades en columnes, cerca, instal·lació, actualització, desinstal·lació, aturada |
 | **Directives** | Valors de directiva aplicats (registre) |
 | **Registres** | Esdeveniments crítics, errors i advertiments dels darrers 3 dies |
+| **Revisió de salut** | Nota sobre 100, punts a corregir i pestanya que permet fer-ho |
+| **Informes** | Informes desats, comparació de dos informes del mateix ordinador o de dos ordinadors |
+| **Fitxa de maquinari** | Placa base, BIOS, processador, mòduls de memòria, targetes gràfiques, pantalles |
+| **Discos** | Salut, temperatura, desgast i detall SMART (SATA i NVMe), volums |
+| **Bateria** | Capacitat original i actual, cicles, evolució |
+| **Proves** | Velocitat del disc, de la memòria i del processador; pantalla, teclat, so, micròfon, càmera |
+| **Estabilitat** | Pantalles blaves explicades, aturades brusques, errors, durada dels inicis |
+| **Intune i domini** | Unió, inscripció, sincronització, aplicacions desplegades, errors, arxiu de diagnòstic |
+| **Actualitzacions de Windows** | Pendents, historial, correccions, pausa i represa |
+| **Certificats** | Els de l'ordinador i de l'usuari, primer els caducats |
+| **Ports i recursos compartits** | Connexions i ports oberts amb el seu programa, carpetes compartides, ordinadors connectats |
+| **Processos** | Càrrega, memòria, línia d'ordres, aturada; què bloqueja un fitxer |
+| **Inici de Windows** | Tot el que s'obre amb Windows: desactivat i reactivat, mai suprimit |
+| **Desinstal·lació** | Programa tret i les seves restes mogudes a una còpia que es pot reposar |
+| **Reinstal·lació** | Aplicacions de Winget, unitats i impressores de xarxa desades en un ordinador i reposades en un altre |
+| **Espai al disc · Duplicats** | Mapa visual, fitxers més grans, duplicats per contingut, paperera |
+| **Reparacions ràpides** | Windows Update, xarxa, impressió, cerca, hora, Store, tallafoc, hosts, icones |
+| **Privadesa** | Publicitat, telemetria, suggeriments, Recall, Copilot, aplicacions preinstal·lades; retorn als valors originals |
 
 **Mode expert** (a les Opcions):
 
@@ -75,11 +93,27 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 - **Accions de risc**: confirmació i després punt de restauració (ajustable).
 - **Totes les taules**: copiar una cel·la, una fila o tota la taula (clic dret o Ctrl+C); ordenar per data, nombre o mida; moure i redimensionar les columnes.
 - **Informe**: HTML amb els colors del tema, obert en acabar, i llibre d'Excel, a `C:\ProgramData\Workstation Tools\Rapports`.
+- **Grups i cerca**: les pestanyes estan ordenades per grups; Ctrl + F cerca a les pestanyes, les Opcions i les taules ja llegides.
+- **Alertes al costat del rellotge**: disc ple, desgastat o massa calent, memòria gairebé plena, pantalla blava recent (es poden desactivar).
 - **Historial de versions**: pàgina amb els colors del tema, des de les Opcions.
 
 ### 🧩 Mòduls
 
-Fitxers `.dll` posats a la carpeta `Modules`. Un mòdul absent no apareix enlloc. De moment no s'inclou cap mòdul.
+Fitxers `.dll` posats a la carpeta `Modules`. Un mòdul absent no apareix enlloc. **Temperatures**, inclòs amb l'eina, llegeix les temperatures, els ventiladors i les tensions. Els sensors del processador i de la placa base necessiten el controlador gratuït [PawnIO](https://pawnio.eu), que s'instal·la a part. Suprimir el fitxer treu el mòdul.
+
+### ⌨️ Línia d'ordres
+
+Sense finestra ni icona: per a Intune, una tasca programada o un script.
+
+```
+Workstation-Tools.exe --rapport --dossier D:\Rapports --formats html,json
+Workstation-Tools.exe --sante --seuil 70
+Workstation-Tools.exe --comparer avant.json apres.json
+```
+
+Codis de sortida: 0 = bé, 1 = nota per sota del llindar o diferències, 2 = error. `--aide` mostra la llista de pestanyes.
+
+La versió de Microsoft Store no inclou desinstal·lació, privadesa, reinstal·lació, reparacions, neteja del registre, mòduls ni instal·lació amb Winget.
 
 ## 📦 Obtenir l'eina
 

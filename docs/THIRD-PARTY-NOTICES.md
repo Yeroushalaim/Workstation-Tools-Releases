@@ -7,6 +7,9 @@ Workstation Tools is licensed under its own license (Workstation Tools — Licen
 | [MaterialDesignThemes, MaterialDesignColors](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) | MIT License | James Willock, Mulholland Software and Contributors | Material Design 3 style of the user interface |
 | [Roboto](https://github.com/googlefonts/roboto-classic) | Apache License 2.0 | Google | Font shipped with MaterialDesignThemes |
 | [.NET 10 runtime, WPF, Windows Forms, System.Management, System.Diagnostics.EventLog, System.ServiceProcess.ServiceController](https://github.com/dotnet/runtime) | MIT License | .NET Foundation and Contributors | Runtime embedded in the executable |
+| [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [DiskInfoToolkit](https://github.com/Blacktempel/DiskInfoToolkit), [RAMSPDToolkit](https://github.com/Blacktempel/RAMSPDToolkit), [BlackSharp.Core](https://github.com/Blacktempel/BlackSharp) | Mozilla Public License 2.0 | LibreHardwareMonitor and Contributors; Blacktempel | Temperatures module (reading the sensors), unmodified; not in the Microsoft Store version |
+| [HidSharp](https://software.seekye.com/hidsharp) | Apache License 2.0 | James F. Bellinger | Temperatures module; not in the Microsoft Store version |
+| [System.IO.Ports](https://github.com/dotnet/runtime), Mono.Posix.NETStandard | MIT License | .NET Foundation and Contributors; Microsoft | Temperatures module; not in the Microsoft Store version |
 | [Inno Setup](https://jrsoftware.org/isinfo.htm) | Inno Setup License | Jordan Russell; portions Martijn Laan | Installer (Setup) only, not part of the tool |
 
 ## MIT License
@@ -41,7 +44,11 @@ SOFTWARE.
 
 ## Apache License 2.0
 
-Applies to the Roboto font. Full text: https://www.apache.org/licenses/LICENSE-2.0
+Applies to the Roboto font and to HidSharp (Copyright 2010-2025 James F. Bellinger). Full text: https://www.apache.org/licenses/LICENSE-2.0
+
+## Mozilla Public License 2.0
+
+Applies to LibreHardwareMonitorLib, DiskInfoToolkit, RAMSPDToolkit and BlackSharp.Core, used without modification. Their source code is available at the addresses in the table above. Full text: https://www.mozilla.org/MPL/2.0/
 
 ## Inno Setup License
 

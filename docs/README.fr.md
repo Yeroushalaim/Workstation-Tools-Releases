@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
-Version 2.0.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+Version 2.4.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -54,13 +54,31 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 | **Utilisateurs** | Comptes locaux (administrateur, dernière utilisation), autres comptes avec un profil, groupes locaux désignés par leur SID |
 | **Licences** | Licences Windows et Office, clé masquée sauf en mode expert ; toujours masquée dans le rapport |
 | **Périphériques** | Matériel, périphériques en erreur en tête de liste |
-| **Pilotes** | Pilotes installés, fournisseur, version et date |
+| **Pilotes** | Pilotes installés, fournisseur, version et date ; sauvegarde et réinstallation |
 | **Internet** | Cartes actives (IP, passerelle, DNS, vitesse, MAC) et test d'accès |
 | **Wi-Fi** | Connexion actuelle et réseaux visibles (signal, canal, bande, sécurité) |
 | **Réseau et sécurité** | Pare-feu, Microsoft Defender ou autre antivirus, BitLocker, TPM, démarrage sécurisé, UAC |
 | **Winget** | Applications installées en colonnes, recherche, installation, mise à jour, désinstallation, arrêt |
 | **Stratégies** | Valeurs de stratégie appliquées (registre) |
 | **Journaux** | Événements critiques, erreurs et avertissements des 3 derniers jours |
+| **Bilan de santé** | Note sur 100, points à corriger et onglet qui permet de le faire |
+| **Rapports** | Rapports enregistrés, comparaison de deux rapports du même ordinateur ou de deux ordinateurs |
+| **Fiche matérielle** | Carte mère, BIOS, processeur, barrettes de mémoire, cartes graphiques, écrans |
+| **Disques** | Santé, température, usure et détail SMART (SATA et NVMe), volumes |
+| **Batterie** | Capacité d'origine et actuelle, cycles, évolution |
+| **Tests** | Vitesse du disque, de la mémoire et du processeur ; écran, clavier, son, micro, caméra |
+| **Stabilité** | Écrans bleus expliqués, arrêts brutaux, plantages, durée des démarrages |
+| **Intune et domaine** | Jonction, inscription, synchronisation, applications déployées, erreurs, archive de diagnostic |
+| **Mises à jour Windows** | Attente, historique, correctifs, suspension et reprise |
+| **Certificats** | Ceux de l'ordinateur et de l'utilisateur, les expirés d'abord |
+| **Ports et partages** | Connexions et ports ouverts avec leur programme, dossiers partagés, ordinateurs connectés |
+| **Processus** | Charge, mémoire, ligne de commande, arrêt ; ce qui verrouille un fichier |
+| **Démarrage** | Tout ce qui se lance avec Windows : désactivé et réactivé, jamais supprimé |
+| **Désinstallation** | Programme retiré, puis ses restes déplacés dans une sauvegarde qui peut être remise |
+| **Réinstallation** | Applications Winget, lecteurs et imprimantes réseau enregistrés sur un ordinateur, remis sur un autre |
+| **Espace disque · Doublons** | Carte visuelle, plus gros fichiers, doublons par contenu, corbeille |
+| **Réparations rapides** | Windows Update, réseau, impression, recherche, heure, Store, pare-feu, hosts, icônes |
+| **Confidentialité** | Publicité, télémétrie, suggestions, Recall, Copilot, applications préinstallées ; retour aux valeurs d'origine |
 
 **Mode expert** (dans les Options) :
 
@@ -75,11 +93,27 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 - **Actions à risque** : confirmation, puis point de restauration (réglable).
 - **Tous les tableaux** : copier une cellule, une ligne ou tout le tableau (clic droit ou Ctrl+C) ; trier par date, nombre ou taille ; déplacer et redimensionner les colonnes.
 - **Rapport** : HTML aux couleurs du thème, ouvert à la fin, et classeur Excel, dans `C:\ProgramData\Workstation Tools\Rapports`.
+- **Groupes et recherche** : les onglets sont rangés par groupes ; Ctrl + F cherche dans les onglets, les Options et les tableaux déjà lus.
+- **Alertes près de l'horloge** : disque plein, fatigué ou trop chaud, mémoire presque pleine, écran bleu récent (désactivables).
 - **Historique des versions** : page aux couleurs du thème, depuis les Options.
 
 ### 🧩 Modules
 
-Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. Aucun module n'est livré pour l'instant.
+Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), à installer séparément. Supprimer le fichier retire le module.
+
+### ⌨️ Ligne de commande
+
+Ni fenêtre, ni icône : pour Intune, une tâche planifiée ou un script.
+
+```
+Workstation-Tools.exe --rapport --dossier D:\Rapports --formats html,json
+Workstation-Tools.exe --sante --seuil 70
+Workstation-Tools.exe --comparer avant.json apres.json
+```
+
+Codes de sortie : 0 = bien, 1 = note sous le seuil ou différences, 2 = erreur. `--aide` donne la liste des onglets.
+
+La version du Microsoft Store n'a ni désinstallation, ni confidentialité, ni réinstallation, ni réparations, ni nettoyage du registre, ni modules, ni installation Winget.
 
 ## 📦 Obtenir l'outil
 

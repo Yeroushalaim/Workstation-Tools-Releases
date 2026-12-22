@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Windows computer diagnostics and troubleshooting, in Material Design 3 style</b><br>
-Version 2.0.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
+Version 2.4.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -54,13 +54,31 @@ All data is read in the background and kept in memory: switching tabs is instant
 | **Users** | Local accounts (administrator, last use), other accounts with a profile, local groups identified by SID |
 | **Licenses** | Windows and Office licenses, key masked except in expert mode; always masked in the report |
 | **Devices** | Hardware, faulty devices listed first |
-| **Drivers** | Installed drivers, provider, version and date |
+| **Drivers** | Installed drivers, provider, version and date; backup and reinstallation |
 | **Internet** | Active adapters (IP, gateway, DNS, speed, MAC) and access test |
 | **Wi-Fi** | Current connection and visible networks (signal, channel, band, security) |
 | **Network and security** | Firewall, Microsoft Defender or another antivirus, BitLocker, TPM, Secure Boot, UAC |
 | **Winget** | Installed apps in columns, search, install, update, uninstall, stop |
 | **Policies** | Applied policy values (registry) |
 | **Logs** | Critical events, errors and warnings of the last 3 days |
+| **Health check** | Score out of 100, the points to fix and the tab that fixes them |
+| **Reports** | Saved reports, comparison of two reports from the same computer or from two computers |
+| **Hardware details** | Motherboard, BIOS, processor, memory modules, graphics cards, displays |
+| **Disks** | Health, temperature, wear and SMART details (SATA and NVMe), volumes |
+| **Battery** | Original and current capacity, cycles, history |
+| **Tests** | Disk, memory and processor speed; display, keyboard, sound, microphone, camera |
+| **Stability** | Blue screens explained, sudden shutdowns, crashes, startup duration |
+| **Intune and domain** | Join state, enrollment, sync, deployed apps, errors, diagnostic archive |
+| **Windows updates** | Pending, history, installed updates, pause and resume |
+| **Certificates** | Computer and user certificates, expired ones first |
+| **Ports and shares** | Connections and open ports with their program, shared folders, connected computers |
+| **Processes** | Load, memory, command line, stop; what locks a file |
+| **Startup** | Everything launched with Windows: disabled and enabled again, never deleted |
+| **Uninstall** | Program removed, then its leftovers moved to a backup that can be put back |
+| **Reinstallation** | Winget apps, network drives and printers saved on one computer, put back on another |
+| **Disk space · Duplicates** | Visual map, largest files, duplicates by content, Recycle Bin |
+| **Quick repairs** | Windows Update, network, printing, search, time, Store, firewall, hosts, icons |
+| **Privacy** | Ads, telemetry, suggestions, Recall, Copilot, preinstalled apps; original values can be restored |
 
 **Expert mode** (in the Options):
 
@@ -75,11 +93,27 @@ All data is read in the background and kept in memory: switching tabs is instant
 - **Risky actions**: confirmation, then a restore point (can be turned off).
 - **All tables**: copy a cell, a row or the whole table (right-click or Ctrl+C); sort by date, number or size; move and resize columns.
 - **Report**: HTML in the theme colors, opened when finished, and an Excel workbook, in `C:\ProgramData\Workstation Tools\Rapports`.
+- **Groups and search**: tabs are arranged in groups; Ctrl + F searches the tabs, the Options and the tables already read.
+- **Alerts next to the clock**: disk full, worn or too hot, memory almost full, recent blue screen (can be turned off).
 - **Version history**: page in the theme colors, from the Options.
 
 ### 🧩 Modules
 
-`.dll` files placed in the `Modules` folder. A missing module appears nowhere. No module is shipped yet.
+`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, installed separately. Delete the file to remove the module.
+
+### ⌨️ Command line
+
+No window, no icon: for Intune, a scheduled task or a script.
+
+```
+Workstation-Tools.exe --rapport --dossier D:\Rapports --formats html,json
+Workstation-Tools.exe --sante --seuil 70
+Workstation-Tools.exe --comparer avant.json apres.json
+```
+
+Exit codes: 0 = good, 1 = score below the threshold or differences, 2 = error. `--aide` lists the tabs.
+
+The Microsoft Store version leaves out uninstalling, privacy, reinstallation, repairs, registry cleanup, modules and Winget installation.
 
 ## 📦 Getting the tool
 
