@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnosi i reparació d'un equip Windows, amb estil Material Design 3</b><br>
-Versió 2.4.2 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
+Versió 2.4.3 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -52,7 +52,7 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 |---|---|
 | **Tauler** | Mosaics d'estat i corbes en directe |
 | **Usuaris** | Comptes locals (administrador, darrer ús), altres comptes amb perfil, grups locals identificats pel SID |
-| **Llicències** | Llicències de Windows i Office, clau oculta excepte en mode expert; sempre oculta a l'informe |
+| **Llicències** | Llicències de Windows i Office, amb la clau completa quan Windows la conserva (se selecciona o es copia amb clic dret); sempre oculta a l'informe |
 | **Dispositius** | Maquinari, dispositius amb error al principi de la llista |
 | **Controladors** | Controladors instal·lats, proveïdor, versió i data; còpia i reinstal·lació |
 | **Internet** | Adaptadors actius (IP, passarel·la, DNS, velocitat, MAC) i prova d'accés |

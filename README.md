@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Windows computer diagnostics and troubleshooting, in Material Design 3 style</b><br>
-Version 2.4.2 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
+Version 2.4.3 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -52,7 +52,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 |---|---|
 | **Dashboard** | Status tiles and live charts |
 | **Users** | Local accounts (administrator, last use), other accounts with a profile, local groups identified by SID |
-| **Licenses** | Windows and Office licenses, key masked except in expert mode; always masked in the report |
+| **Licenses** | Windows and Office licenses, with the full key when Windows keeps it (select it or right-click to copy); always masked in the report |
 | **Devices** | Hardware, faulty devices listed first |
 | **Drivers** | Installed drivers, provider, version and date; backup and reinstallation |
 | **Internet** | Active adapters (IP, gateway, DNS, speed, MAC) and access test |

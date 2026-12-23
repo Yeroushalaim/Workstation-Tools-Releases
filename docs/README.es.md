@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnóstico y reparación de un equipo Windows, con estilo Material Design 3</b><br>
-Versión 2.4.2 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
+Versión 2.4.3 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -52,7 +52,7 @@ Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio 
 |---|---|
 | **Panel** | Mosaicos de estado y curvas en directo |
 | **Usuarios** | Cuentas locales (administrador, último uso), otras cuentas con perfil, grupos locales identificados por SID |
-| **Licencias** | Licencias de Windows y Office, clave oculta salvo en modo experto; siempre oculta en el informe |
+| **Licencias** | Licencias de Windows y Office, con la clave completa cuando Windows la conserva (se selecciona o se copia con clic derecho); siempre oculta en el informe |
 | **Dispositivos** | Hardware, dispositivos con error al principio de la lista |
 | **Controladores** | Controladores instalados, proveedor, versión y fecha; copia y reinstalación |
 | **Internet** | Adaptadores activos (IP, puerta de enlace, DNS, velocidad, MAC) y prueba de acceso |

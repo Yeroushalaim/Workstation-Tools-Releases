@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
-Version 2.4.2 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+Version 2.4.3 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -52,7 +52,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 |---|---|
 | **Tableau de bord** | Tuiles d'état et courbes en direct |
 | **Utilisateurs** | Comptes locaux (administrateur, dernière utilisation), autres comptes avec un profil, groupes locaux désignés par leur SID |
-| **Licences** | Licences Windows et Office, clé masquée sauf en mode expert ; toujours masquée dans le rapport |
+| **Licences** | Licences Windows et Office, avec la clé complète quand Windows la garde (à sélectionner ou à copier par clic droit) ; toujours masquée dans le rapport |
 | **Périphériques** | Matériel, périphériques en erreur en tête de liste |
 | **Pilotes** | Pilotes installés, fournisseur, version et date ; sauvegarde et réinstallation |
 | **Internet** | Cartes actives (IP, passerelle, DNS, vitesse, MAC) et test d'accès |
