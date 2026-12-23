@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Windows computer diagnostics and troubleshooting, in Material Design 3 style</b><br>
-Version 2.4.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
+Version 2.4.1 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -93,7 +93,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 - **Risky actions**: confirmation, then a restore point (can be turned off).
 - **All tables**: copy a cell, a row or the whole table (right-click or Ctrl+C); sort by date, number or size; move and resize columns.
 - **Report**: HTML in the theme colors, opened when finished, and an Excel workbook, in `C:\ProgramData\Workstation Tools\Rapports`.
-- **Groups and search**: tabs are arranged in groups; Ctrl + F searches the tabs, the Options and the tables already read.
+- **Menu and search**: collapsible menu on the left, with tabs sorted by group, or tabs at the top on a single line, as chosen in Options › Appearance. Ctrl + F searches the tabs, the Options and the tables already read. The Windows title bar can be hidden or shown.
 - **Alerts next to the clock**: disk full, worn or too hot, memory almost full, recent blue screen (can be turned off).
 - **Version history**: page in the theme colors, from the Options.
 

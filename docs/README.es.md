@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnóstico y reparación de un equipo Windows, con estilo Material Design 3</b><br>
-Versión 2.4.0 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
+Versión 2.4.1 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -93,7 +93,7 @@ Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio 
 - **Acciones de riesgo**: confirmación y luego punto de restauración (ajustable).
 - **Todas las tablas**: copiar una celda, una fila o toda la tabla (clic derecho o Ctrl+C); ordenar por fecha, número o tamaño; mover y redimensionar las columnas.
 - **Informe**: HTML con los colores del tema, abierto al terminar, y libro de Excel, en `C:\ProgramData\Workstation Tools\Rapports`.
-- **Grupos y búsqueda**: las pestañas están ordenadas por grupos; Ctrl + F busca en las pestañas, las Opciones y las tablas ya leídas.
+- **Menú y búsqueda**: menú plegable a la izquierda, con las pestañas ordenadas por grupos, o pestañas arriba en una sola línea, a elegir en Opciones › Apariencia. Ctrl + F busca en las pestañas, las Opciones y las tablas ya leídas. La barra de título de Windows se puede ocultar o mostrar.
 - **Alertas junto al reloj**: disco lleno, desgastado o demasiado caliente, memoria casi llena, pantalla azul reciente (se pueden desactivar).
 - **Historial de versiones**: página con los colores del tema, desde las Opciones.
 

@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnosi i reparació d'un equip Windows, amb estil Material Design 3</b><br>
-Versió 2.4.0 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
+Versió 2.4.1 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -93,7 +93,7 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 - **Accions de risc**: confirmació i després punt de restauració (ajustable).
 - **Totes les taules**: copiar una cel·la, una fila o tota la taula (clic dret o Ctrl+C); ordenar per data, nombre o mida; moure i redimensionar les columnes.
 - **Informe**: HTML amb els colors del tema, obert en acabar, i llibre d'Excel, a `C:\ProgramData\Workstation Tools\Rapports`.
-- **Grups i cerca**: les pestanyes estan ordenades per grups; Ctrl + F cerca a les pestanyes, les Opcions i les taules ja llegides.
+- **Menú i cerca**: menú plegable a l'esquerra, amb les pestanyes ordenades per grups, o pestanyes a dalt en una sola línia, a triar a Opcions › Aparença. Ctrl + F cerca a les pestanyes, les Opcions i les taules ja llegides. La barra de títol de Windows es pot amagar o mostrar.
 - **Alertes al costat del rellotge**: disc ple, desgastat o massa calent, memòria gairebé plena, pantalla blava recent (es poden desactivar).
 - **Historial de versions**: pàgina amb els colors del tema, des de les Opcions.
 

@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
-Version 2.4.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+Version 2.4.1 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -93,7 +93,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 - **Actions à risque** : confirmation, puis point de restauration (réglable).
 - **Tous les tableaux** : copier une cellule, une ligne ou tout le tableau (clic droit ou Ctrl+C) ; trier par date, nombre ou taille ; déplacer et redimensionner les colonnes.
 - **Rapport** : HTML aux couleurs du thème, ouvert à la fin, et classeur Excel, dans `C:\ProgramData\Workstation Tools\Rapports`.
-- **Groupes et recherche** : les onglets sont rangés par groupes ; Ctrl + F cherche dans les onglets, les Options et les tableaux déjà lus.
+- **Menu et recherche** : menu à gauche repliable, où les onglets sont rangés par groupes, ou onglets en haut sur une seule ligne, au choix dans Options › Apparence. Ctrl + F cherche dans les onglets, les Options et les tableaux déjà lus. La barre de titre Windows peut être masquée ou affichée.
 - **Alertes près de l'horloge** : disque plein, fatigué ou trop chaud, mémoire presque pleine, écran bleu récent (désactivables).
 - **Historique des versions** : page aux couleurs du thème, depuis les Options.
 
