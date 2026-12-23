@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnosi i reparació d'un equip Windows, amb estil Material Design 3</b><br>
-Versió 2.4.3 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
+Versió 2.4.4 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
