@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Windows computer diagnostics and troubleshooting, in Material Design 3 style</b><br>
-Version 2.4.4 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
+Version 2.5.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -99,7 +99,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 
 ### 🧩 Modules
 
-`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, installed separately. Delete the file to remove the module.
+`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, installed separately. Modules can be updated without reinstalling the tool (Options › Updates). Delete the file to remove the module.
 
 ### ⌨️ Command line
 

@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
-Version 2.4.4 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+Version 2.5.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -99,7 +99,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 
 ### 🧩 Modules
 
-Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), à installer séparément. Supprimer le fichier retire le module.
+Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), à installer séparément. Les modules se mettent à jour sans réinstaller l'outil (Options › Mises à jour). Supprimer le fichier retire le module.
 
 ### ⌨️ Ligne de commande
 
