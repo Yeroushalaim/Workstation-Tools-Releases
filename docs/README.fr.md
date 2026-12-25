@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
-Version 2.6.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+Version 2.7.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -43,6 +43,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 </p>
 
 - Quatre couleurs dominantes, chacune avec son logo et son icône.
+- Trois thèmes de plus avec le module Thèmes : Noir et blanc, Aluminium et Arc-en-ciel (couleur qui change lentement, désactivable).
 - Thème clair, sombre ou automatique (celui de Windows).
 - Français, espagnol, catalan et anglais.
 - Icône près de l'horloge : processeur, mémoire et mode gaming dans l'info-bulle ; démarrage avec Windows possible, réduit dans la zone de notification.
@@ -102,7 +103,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 
 ### 🧩 Modules
 
-Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), que l'outil propose de télécharger et d'installer. Les modules se mettent à jour sans réinstaller l'outil (Options › Mises à jour). Supprimer le fichier retire le module.
+Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), que l'outil propose de télécharger et d'installer. **Thèmes**, livré lui aussi avec l'outil, ajoute les thèmes Noir et blanc, Aluminium et Arc-en-ciel (Options › Apparence). Les modules se mettent à jour sans réinstaller l'outil (Options › Mises à jour). Supprimer le fichier retire le module.
 
 ### ⌨️ Ligne de commande
 

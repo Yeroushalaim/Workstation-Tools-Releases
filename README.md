@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Windows computer diagnostics and troubleshooting, in Material Design 3 style</b><br>
-Version 2.6.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
+Version 2.7.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -43,6 +43,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 </p>
 
 - Four main colors, each with a matching logo and icon.
+- Three more themes with the Themes module: Black and white, Aluminium and Rainbow (slowly changing color, can be turned off).
 - Light, dark or automatic theme (Windows' own).
 - French, Spanish, Catalan and English.
 - Icon next to the clock: processor, memory and gaming mode in the tooltip; optional start with Windows, minimised to the notification area.
@@ -102,7 +103,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 
 ### 🧩 Modules
 
-`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, which the tool offers to download and install. Modules can be updated without reinstalling the tool (Options › Updates). Delete the file to remove the module.
+`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, which the tool offers to download and install. **Themes**, also shipped with the tool, adds the Black and white, Aluminium and Rainbow themes (Options › Appearance). Modules can be updated without reinstalling the tool (Options › Updates). Delete the file to remove the module.
 
 ### ⌨️ Command line
 

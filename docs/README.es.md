@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnóstico y reparación de un equipo Windows, con estilo Material Design 3</b><br>
-Versión 2.6.0 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
+Versión 2.7.0 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -43,6 +43,7 @@ Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio 
 </p>
 
 - Cuatro colores principales, cada uno con su logotipo y su icono.
+- Tres temas más con el módulo Temas: Blanco y negro, Aluminio y Arcoíris (color que cambia despacio, se puede desactivar).
 - Tema claro, oscuro o automático (el de Windows).
 - Francés, español, catalán e inglés.
 - Icono junto al reloj: procesador, memoria y modo gaming en la información sobre herramientas; inicio con Windows opcional, minimizado en el área de notificación.
@@ -102,7 +103,7 @@ Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio 
 
 ### 🧩 Módulos
 
-Archivos `.dll` colocados en la carpeta `Modules`. Un módulo ausente no aparece en ningún sitio. **Temperaturas**, incluido con la herramienta, lee las temperaturas, los ventiladores y las tensiones. Los sensores del procesador y de la placa base necesitan el controlador gratuito [PawnIO](https://pawnio.eu), que la herramienta propone descargar e instalar. Los módulos se actualizan sin reinstalar la herramienta (Opciones › Actualizaciones). Eliminar el archivo quita el módulo.
+Archivos `.dll` colocados en la carpeta `Modules`. Un módulo ausente no aparece en ningún sitio. **Temperaturas**, incluido con la herramienta, lee las temperaturas, los ventiladores y las tensiones. Los sensores del procesador y de la placa base necesitan el controlador gratuito [PawnIO](https://pawnio.eu), que la herramienta propone descargar e instalar. **Temas**, incluido también con la herramienta, añade los temas Blanco y negro, Aluminio y Arcoíris (Opciones › Apariencia). Los módulos se actualizan sin reinstalar la herramienta (Opciones › Actualizaciones). Eliminar el archivo quita el módulo.
 
 ### ⌨️ Línea de comandos
 
