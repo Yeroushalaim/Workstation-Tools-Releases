@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnosi i reparació d'un equip Windows, amb estil Material Design 3</b><br>
-Versió 2.5.0 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
+Versió 2.6.0 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -28,7 +28,8 @@ Workstation Tools reuneix en una sola finestra el que cal per diagnosticar i res
 | Equip · Processador · Memòria | Nom, versió de Windows, temps des de l'inici; càrrega del processador i de la memòria en directe |
 | Disc del sistema · Targeta gràfica | Espai lliure, comprovació sol·licitada; targeta i versió del controlador |
 | Xarxa · Internet · Windows · Llicència · Seguretat | Adaptador actiu, accés a Internet i latència; activació i darrera actualització; tallafoc, antivirus, BitLocker, TPM |
-| Càrrega en directe | Corbes del processador i de la memòria |
+| Càrrega en directe | Processador, memòria, targeta gràfica, disc, bateria i temperatura, a triar; es redueix o se separa en una finestra petita |
+| Nuclis del processador · Ventiladors | Càrrega i freqüència de cada nucli; velocitat, temperatura i potència (s'activen a Opcions › Tauler) |
 
 Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pestanya és immediat.
 
@@ -64,6 +65,7 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 | **Revisió de salut** | Nota sobre 100, punts a corregir i pestanya que permet fer-ho |
 | **Informes** | Informes desats, comparació de dos informes del mateix ordinador o de dos ordinadors |
 | **Fitxa de maquinari** | Placa base, BIOS, processador, mòduls de memòria, targetes gràfiques, pantalles |
+| **Temperatures i ventiladors** | Sensors del processador, de la targeta gràfica, dels discos i de la placa base; ventiladors dels ordinadors de joc ASUS, MSI, Lenovo, HP, Dell i Acer; diagnòstic per copiar |
 | **Discos** | Salut, temperatura, desgast i detall SMART (SATA i NVMe), volums |
 | **Bateria** | Capacitat original i actual, cicles, evolució |
 | **Proves** | Velocitat del disc, de la memòria i del processador; pantalla, teclat, so, micròfon, càmera |
@@ -92,6 +94,7 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 - **Drets d'administrador a petició**: l'eina s'obre amb drets normals. Les accions que en necessiten més porten un escut; amb la vostra aprovació, l'eina es torna a obrir com a administrador a la mateixa pestanya.
 - **Accions de risc**: confirmació i després punt de restauració (ajustable).
 - **Totes les taules**: copiar una cel·la, una fila o tota la taula (clic dret o Ctrl+C); ordenar per data, nombre o mida; moure i redimensionar les columnes.
+- **Infografia**: què fa cada pestanya, en una pàgina amb els colors del tema, imprimible o en PDF (icona al costat d'Opcions).
 - **Informe**: HTML amb els colors del tema, obert en acabar, i llibre d'Excel, a `C:\ProgramData\Workstation Tools\Rapports`.
 - **Menú i cerca**: menú plegable a l'esquerra, amb les pestanyes ordenades per grups, o pestanyes a dalt en una sola línia, a triar a Opcions › Aparença. Ctrl + F cerca a les pestanyes, les Opcions i les taules ja llegides. La barra de títol de Windows es pot amagar o mostrar.
 - **Alertes al costat del rellotge**: disc ple, desgastat o massa calent, memòria gairebé plena, pantalla blava recent (es poden desactivar).
@@ -99,7 +102,7 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 
 ### 🧩 Mòduls
 
-Fitxers `.dll` posats a la carpeta `Modules`. Un mòdul absent no apareix enlloc. **Temperatures**, inclòs amb l'eina, llegeix les temperatures, els ventiladors i les tensions. Els sensors del processador i de la placa base necessiten el controlador gratuït [PawnIO](https://pawnio.eu), que s'instal·la a part. Els mòduls s'actualitzen sense reinstal·lar l'eina (Opcions › Actualitzacions). Suprimir el fitxer treu el mòdul.
+Fitxers `.dll` posats a la carpeta `Modules`. Un mòdul absent no apareix enlloc. **Temperatures**, inclòs amb l'eina, llegeix les temperatures, els ventiladors i les tensions. Els sensors del processador i de la placa base necessiten el controlador gratuït [PawnIO](https://pawnio.eu), que l'eina proposa baixar i instal·lar. Els mòduls s'actualitzen sense reinstal·lar l'eina (Opcions › Actualitzacions). Suprimir el fitxer treu el mòdul.
 
 ### ⌨️ Línia d'ordres
 

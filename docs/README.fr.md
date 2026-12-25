@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
-Version 2.5.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+Version 2.6.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -28,7 +28,8 @@ Workstation Tools rassemble dans une seule fenêtre ce qu'il faut pour diagnosti
 | Ordinateur · Processeur · Mémoire | Nom, version de Windows, durée depuis le démarrage ; charge du processeur et de la mémoire en direct |
 | Disque système · Carte graphique | Espace libre, vérification demandée ; carte et version du pilote |
 | Réseau · Internet · Windows · Licence · Sécurité | Carte active, accès à Internet et latence ; activation et dernière mise à jour ; pare-feu, antivirus, BitLocker, TPM |
-| Charge en direct | Courbes du processeur et de la mémoire |
+| Charge en direct | Processeur, mémoire, carte graphique, disque, batterie et température, au choix ; se réduit ou se détache dans une petite fenêtre |
+| Cœurs du processeur · Ventilateurs | Charge et fréquence de chaque cœur ; vitesse, température et puissance (à activer dans Options › Tableau de bord) |
 
 Toutes les lectures se font en arrière-plan et restent en mémoire : le changement d'onglet est immédiat.
 
@@ -64,6 +65,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 | **Bilan de santé** | Note sur 100, points à corriger et onglet qui permet de le faire |
 | **Rapports** | Rapports enregistrés, comparaison de deux rapports du même ordinateur ou de deux ordinateurs |
 | **Fiche matérielle** | Carte mère, BIOS, processeur, barrettes de mémoire, cartes graphiques, écrans |
+| **Températures et ventilateurs** | Capteurs du processeur, de la carte graphique, des disques et de la carte mère ; ventilateurs des ordinateurs de jeu ASUS, MSI, Lenovo, HP, Dell et Acer ; diagnostic à copier |
 | **Disques** | Santé, température, usure et détail SMART (SATA et NVMe), volumes |
 | **Batterie** | Capacité d'origine et actuelle, cycles, évolution |
 | **Tests** | Vitesse du disque, de la mémoire et du processeur ; écran, clavier, son, micro, caméra |
@@ -92,6 +94,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 - **Droits administrateur à la demande** : l'outil s'ouvre avec les droits normaux. Les actions qui en demandent plus portent un bouclier ; après votre accord, l'outil se rouvre en administrateur sur le même onglet.
 - **Actions à risque** : confirmation, puis point de restauration (réglable).
 - **Tous les tableaux** : copier une cellule, une ligne ou tout le tableau (clic droit ou Ctrl+C) ; trier par date, nombre ou taille ; déplacer et redimensionner les colonnes.
+- **Infographie** : ce que fait chaque onglet, sur une page aux couleurs du thème, imprimable ou en PDF (icône à côté d'Options).
 - **Rapport** : HTML aux couleurs du thème, ouvert à la fin, et classeur Excel, dans `C:\ProgramData\Workstation Tools\Rapports`.
 - **Menu et recherche** : menu à gauche repliable, où les onglets sont rangés par groupes, ou onglets en haut sur une seule ligne, au choix dans Options › Apparence. Ctrl + F cherche dans les onglets, les Options et les tableaux déjà lus. La barre de titre Windows peut être masquée ou affichée.
 - **Alertes près de l'horloge** : disque plein, fatigué ou trop chaud, mémoire presque pleine, écran bleu récent (désactivables).
@@ -99,7 +102,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 
 ### 🧩 Modules
 
-Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), à installer séparément. Les modules se mettent à jour sans réinstaller l'outil (Options › Mises à jour). Supprimer le fichier retire le module.
+Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), que l'outil propose de télécharger et d'installer. Les modules se mettent à jour sans réinstaller l'outil (Options › Mises à jour). Supprimer le fichier retire le module.
 
 ### ⌨️ Ligne de commande
 

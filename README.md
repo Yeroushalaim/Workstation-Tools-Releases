@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Windows computer diagnostics and troubleshooting, in Material Design 3 style</b><br>
-Version 2.5.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
+Version 2.6.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -28,7 +28,8 @@ Workstation Tools gathers in one window what you need to diagnose and fix a Wind
 | Computer · Processor · Memory | Name, Windows version, time since startup; live processor and memory load |
 | System disk · Graphics card | Free space, check requested; card and driver version |
 | Network · Internet · Windows · License · Security | Active adapter, Internet access and latency; activation and last update; firewall, antivirus, BitLocker, TPM |
-| Live load | Processor and memory charts |
+| Live load | Processor, memory, graphics card, disk, battery and temperature, as you choose; shrinks or detaches into a small window |
+| Processor cores · Fans | Load and frequency of each core; speed, temperature and power (to be turned on in Options › Dashboard) |
 
 All data is read in the background and kept in memory: switching tabs is instant.
 
@@ -64,6 +65,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 | **Health check** | Score out of 100, the points to fix and the tab that fixes them |
 | **Reports** | Saved reports, comparison of two reports from the same computer or from two computers |
 | **Hardware details** | Motherboard, BIOS, processor, memory modules, graphics cards, displays |
+| **Temperatures and fans** | Sensors of the processor, graphics card, disks and motherboard; fans of ASUS, MSI, Lenovo, HP, Dell and Acer gaming computers; diagnosis to copy |
 | **Disks** | Health, temperature, wear and SMART details (SATA and NVMe), volumes |
 | **Battery** | Original and current capacity, cycles, history |
 | **Tests** | Disk, memory and processor speed; display, keyboard, sound, microphone, camera |
@@ -92,6 +94,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 - **Administrator rights on demand**: the tool opens with standard rights. Actions that need more carry a shield; after your approval, the tool reopens as administrator on the same tab.
 - **Risky actions**: confirmation, then a restore point (can be turned off).
 - **All tables**: copy a cell, a row or the whole table (right-click or Ctrl+C); sort by date, number or size; move and resize columns.
+- **Infographic**: what each tab does, on one page in the theme colors, printable or as a PDF (icon next to Options).
 - **Report**: HTML in the theme colors, opened when finished, and an Excel workbook, in `C:\ProgramData\Workstation Tools\Rapports`.
 - **Menu and search**: collapsible menu on the left, with tabs sorted by group, or tabs at the top on a single line, as chosen in Options › Appearance. Ctrl + F searches the tabs, the Options and the tables already read. The Windows title bar can be hidden or shown.
 - **Alerts next to the clock**: disk full, worn or too hot, memory almost full, recent blue screen (can be turned off).
@@ -99,7 +102,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 
 ### 🧩 Modules
 
-`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, installed separately. Modules can be updated without reinstalling the tool (Options › Updates). Delete the file to remove the module.
+`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, which the tool offers to download and install. Modules can be updated without reinstalling the tool (Options › Updates). Delete the file to remove the module.
 
 ### ⌨️ Command line
 
