@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Windows computer diagnostics and troubleshooting, in Material Design 3 style</b><br>
-Version 2.8.1 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
+Version 2.9.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -59,7 +59,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 | **Drivers** | Installed drivers, provider, version and date; backup and reinstallation |
 | **Internet** | Active adapters (IP, gateway, DNS, speed, MAC) and access test |
 | **Wi-Fi** | Current connection and visible networks (signal, channel, band, security) |
-| **Network and security** | Firewall, Microsoft Defender or another antivirus, BitLocker, TPM, Secure Boot, UAC |
+| **Security** | Firewall, Microsoft Defender or another antivirus, BitLocker, TPM, Secure Boot, UAC |
 | **Winget** | Installed apps in columns, search, install, update, uninstall, stop |
 | **Policies** | Applied policy values (registry) |
 | **Logs** | Critical events, errors and warnings of the last 3 days |

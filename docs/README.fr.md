@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
-Version 2.8.1 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+Version 2.9.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -59,7 +59,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 | **Pilotes** | Pilotes installés, fournisseur, version et date ; sauvegarde et réinstallation |
 | **Internet** | Cartes actives (IP, passerelle, DNS, vitesse, MAC) et test d'accès |
 | **Wi-Fi** | Connexion actuelle et réseaux visibles (signal, canal, bande, sécurité) |
-| **Réseau et sécurité** | Pare-feu, Microsoft Defender ou autre antivirus, BitLocker, TPM, démarrage sécurisé, UAC |
+| **Sécurité** | Pare-feu, Microsoft Defender ou autre antivirus, BitLocker, TPM, démarrage sécurisé, UAC |
 | **Winget** | Applications installées en colonnes, recherche, installation, mise à jour, désinstallation, arrêt |
 | **Stratégies** | Valeurs de stratégie appliquées (registre) |
 | **Journaux** | Événements critiques, erreurs et avertissements des 3 derniers jours |

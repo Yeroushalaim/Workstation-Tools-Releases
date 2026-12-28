@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnóstico y reparación de un equipo Windows, con estilo Material Design 3</b><br>
-Versión 2.8.1 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
+Versión 2.9.0 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -59,7 +59,7 @@ Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio 
 | **Controladores** | Controladores instalados, proveedor, versión y fecha; copia y reinstalación |
 | **Internet** | Adaptadores activos (IP, puerta de enlace, DNS, velocidad, MAC) y prueba de acceso |
 | **Wi-Fi** | Conexión actual y redes visibles (señal, canal, banda, seguridad) |
-| **Red y seguridad** | Firewall, Microsoft Defender u otro antivirus, BitLocker, TPM, arranque seguro, UAC |
+| **Seguridad** | Firewall, Microsoft Defender u otro antivirus, BitLocker, TPM, arranque seguro, UAC |
 | **Winget** | Aplicaciones instaladas en columnas, búsqueda, instalación, actualización, desinstalación, detención |
 | **Directivas** | Valores de directiva aplicados (registro) |
 | **Registros** | Eventos críticos, errores y advertencias de los últimos 3 días |
