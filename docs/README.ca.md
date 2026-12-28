@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnosi i reparació d'un equip Windows, amb estil Material Design 3</b><br>
-Versió 2.9.0 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
+Versió 2.10.0 «Maya» · 1.0 «Gernelle»: versió anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -29,7 +29,7 @@ Workstation Tools reuneix en una sola finestra el que cal per diagnosticar i res
 | Disc del sistema · Targeta gràfica | Espai lliure, comprovació sol·licitada; targeta i versió del controlador |
 | Xarxa · Internet · Windows · Llicència · Seguretat | Adaptador actiu, accés a Internet i latència; activació i darrera actualització; tallafoc, antivirus, BitLocker, TPM |
 | Càrrega en directe | Processador, memòria, targeta gràfica, disc, bateria i temperatura, a triar; es redueix o se separa en una finestra petita |
-| Nuclis del processador · Ventiladors | Càrrega i freqüència de cada nucli; velocitat, temperatura i potència (s'activen a Opcions › Tauler) |
+| Processador · Targeta gràfica | Ventilador dins del seu anell de velocitat, temperatura, càrrega, nuclis o memòria de vídeo, corba; ventiladors de la caixa a sota (s'activa a Opcions › Tauler) |
 
 Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pestanya és immediat.
 
@@ -60,6 +60,7 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 | **Internet** | Adaptadors actius (IP, passarel·la, DNS, velocitat, MAC) i prova d'accés |
 | **Wi-Fi** | Connexió actual i xarxes visibles (senyal, canal, banda, seguretat) |
 | **Seguretat** | Tallafoc, Microsoft Defender o un altre antivirus, BitLocker, TPM, arrencada segura, UAC |
+| **Vulnerabilitats** (mòdul) | Nota d'A a F només d'aquest equip: Windows, programes, controladors, comptes, proteccions, navegadors, signes d'intrusió, còpia de seguretat; correccions reversibles, referència de seguretat de Microsoft, exportació CSV |
 | **Winget** | Aplicacions instal·lades en columnes, cerca, instal·lació, actualització, desinstal·lació, aturada |
 | **Directives** | Valors de directiva aplicats (registre) |
 | **Registres** | Esdeveniments crítics, errors i advertiments dels darrers 3 dies |
@@ -103,7 +104,7 @@ Totes les lectures es fan en segon pla i es desen a la memòria: el canvi de pes
 
 ### 🧩 Mòduls
 
-Fitxers `.dll` posats a la carpeta `Modules`. Un mòdul absent no apareix enlloc. **Temperatures**, inclòs amb l'eina, llegeix les temperatures, els ventiladors i les tensions. Els sensors del processador i de la placa base necessiten el controlador gratuït [PawnIO](https://pawnio.eu), que l'eina proposa baixar i instal·lar. **Temes**, inclòs també amb l'eina, afegeix els temes Blanc i negre, Alumini i Arc de Sant Martí (Opcions › Aparença). Els mòduls s'actualitzen sense reinstal·lar l'eina (Opcions › Actualitzacions). Suprimir el fitxer treu el mòdul.
+Fitxers `.dll` posats a la carpeta `Modules`. Un mòdul absent no apareix enlloc. **Temperatures**, inclòs amb l'eina, llegeix les temperatures, els ventiladors i les tensions. Els sensors del processador i de la placa base necessiten el controlador gratuït [PawnIO](https://pawnio.eu), que l'eina proposa baixar i instal·lar. **Temes**, inclòs també amb l'eina, afegeix els temes Blanc i negre, Alumini i Arc de Sant Martí (Opcions › Aparença). Els mòduls s'actualitzen sense reinstal·lar l'eina (Opcions › Actualitzacions). **Vulnerabilitats**, també inclòs, dona una nota a la seguretat d'aquest equip. Cada mòdul es desinstal·la i es reinstal·la a Opcions › Mòduls.
 
 ### ⌨️ Línia d'ordres
 

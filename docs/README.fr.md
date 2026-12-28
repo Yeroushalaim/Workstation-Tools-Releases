@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnostic et dépannage d'un poste Windows, au style Material Design 3</b><br>
-Version 2.9.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
+Version 2.10.0 « Maya » · 1.0 « Gernelle » : version précédente (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -29,7 +29,7 @@ Workstation Tools rassemble dans une seule fenêtre ce qu'il faut pour diagnosti
 | Disque système · Carte graphique | Espace libre, vérification demandée ; carte et version du pilote |
 | Réseau · Internet · Windows · Licence · Sécurité | Carte active, accès à Internet et latence ; activation et dernière mise à jour ; pare-feu, antivirus, BitLocker, TPM |
 | Charge en direct | Processeur, mémoire, carte graphique, disque, batterie et température, au choix ; se réduit ou se détache dans une petite fenêtre |
-| Cœurs du processeur · Ventilateurs | Charge et fréquence de chaque cœur ; vitesse, température et puissance (à activer dans Options › Tableau de bord) |
+| Processeur · Carte graphique | Ventilateur dans son anneau de vitesse, température, charge, cœurs ou mémoire vidéo, courbe ; ventilateurs du boîtier dessous (à activer dans Options › Tableau de bord) |
 
 Toutes les lectures se font en arrière-plan et restent en mémoire : le changement d'onglet est immédiat.
 
@@ -60,6 +60,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 | **Internet** | Cartes actives (IP, passerelle, DNS, vitesse, MAC) et test d'accès |
 | **Wi-Fi** | Connexion actuelle et réseaux visibles (signal, canal, bande, sécurité) |
 | **Sécurité** | Pare-feu, Microsoft Defender ou autre antivirus, BitLocker, TPM, démarrage sécurisé, UAC |
+| **Vulnérabilités** (module) | Note de A à F de ce poste seulement : Windows, logiciels, pilotes, comptes, protections, navigateurs, signes de compromission, sauvegarde ; corrections réversibles, référence de sécurité de Microsoft, export CSV |
 | **Winget** | Applications installées en colonnes, recherche, installation, mise à jour, désinstallation, arrêt |
 | **Stratégies** | Valeurs de stratégie appliquées (registre) |
 | **Journaux** | Événements critiques, erreurs et avertissements des 3 derniers jours |
@@ -103,7 +104,7 @@ Toutes les lectures se font en arrière-plan et restent en mémoire : le changem
 
 ### 🧩 Modules
 
-Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), que l'outil propose de télécharger et d'installer. **Thèmes**, livré lui aussi avec l'outil, ajoute les thèmes Noir et blanc, Aluminium et Arc-en-ciel (Options › Apparence). Les modules se mettent à jour sans réinstaller l'outil (Options › Mises à jour). Supprimer le fichier retire le module.
+Fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît nulle part. **Températures**, livré avec l'outil, lit les températures, ventilateurs et tensions. Les capteurs du processeur et de la carte mère demandent le pilote gratuit [PawnIO](https://pawnio.eu), que l'outil propose de télécharger et d'installer. **Thèmes**, livré lui aussi avec l'outil, ajoute les thèmes Noir et blanc, Aluminium et Arc-en-ciel (Options › Apparence). Les modules se mettent à jour sans réinstaller l'outil (Options › Mises à jour). **Vulnérabilités**, livré aussi, note la sécurité de ce poste. Chaque module se désinstalle et se réinstalle dans Options › Modules.
 
 ### ⌨️ Ligne de commande
 

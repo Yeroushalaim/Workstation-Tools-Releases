@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Windows computer diagnostics and troubleshooting, in Material Design 3 style</b><br>
-Version 2.9.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
+Version 2.10.0 "Maya" · 1.0 "Gernelle": previous version (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -29,7 +29,7 @@ Workstation Tools gathers in one window what you need to diagnose and fix a Wind
 | System disk · Graphics card | Free space, check requested; card and driver version |
 | Network · Internet · Windows · License · Security | Active adapter, Internet access and latency; activation and last update; firewall, antivirus, BitLocker, TPM |
 | Live load | Processor, memory, graphics card, disk, battery and temperature, as you choose; shrinks or detaches into a small window |
-| Processor cores · Fans | Load and frequency of each core; speed, temperature and power (to be turned on in Options › Dashboard) |
+| Processor · Graphics card | Fan in its speed ring, temperature, load, cores or video memory, chart; case fans below (to be turned on in Options › Dashboard) |
 
 All data is read in the background and kept in memory: switching tabs is instant.
 
@@ -60,6 +60,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 | **Internet** | Active adapters (IP, gateway, DNS, speed, MAC) and access test |
 | **Wi-Fi** | Current connection and visible networks (signal, channel, band, security) |
 | **Security** | Firewall, Microsoft Defender or another antivirus, BitLocker, TPM, Secure Boot, UAC |
+| **Vulnerabilities** (module) | Score from A to F for this computer only: Windows, software, drivers, accounts, protections, browsers, signs of compromise, backup; reversible fixes, Microsoft security baseline, CSV export |
 | **Winget** | Installed apps in columns, search, install, update, uninstall, stop |
 | **Policies** | Applied policy values (registry) |
 | **Logs** | Critical events, errors and warnings of the last 3 days |
@@ -103,7 +104,7 @@ All data is read in the background and kept in memory: switching tabs is instant
 
 ### 🧩 Modules
 
-`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, which the tool offers to download and install. **Themes**, also shipped with the tool, adds the Black and white, Aluminium and Rainbow themes (Options › Appearance). Modules can be updated without reinstalling the tool (Options › Updates). Delete the file to remove the module.
+`.dll` files placed in the `Modules` folder. A missing module appears nowhere. **Temperatures**, shipped with the tool, reads the temperatures, fans and voltages. The processor and motherboard sensors need the free [PawnIO](https://pawnio.eu) driver, which the tool offers to download and install. **Themes**, also shipped with the tool, adds the Black and white, Aluminium and Rainbow themes (Options › Appearance). Modules can be updated without reinstalling the tool (Options › Updates). **Vulnerabilities**, also included, scores the security of this computer. Each module can be uninstalled and reinstalled in Options › Modules.
 
 ### ⌨️ Command line
 

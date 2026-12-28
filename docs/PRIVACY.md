@@ -1,6 +1,6 @@
 # Privacy policy — Workstation Tools
 
-Last updated: 27 December 2026 · [Français](#français) · [Español](#español) · [Català](#català)
+Last updated: 28 December 2026 · [Français](#français) · [Español](#español) · [Català](#català)
 
 ## English
 
@@ -17,7 +17,9 @@ Last updated: 27 December 2026 · [Français](#français) · [Español](#españo
 - `api.github.com` and `github.com` (GitHub), to download the free PawnIO driver, only after you agree; not in the Microsoft Store version;
 - the news sites chosen for the scrolling bar (Fortinet, Microsoft, Zero Day Initiative and Zataz by default), read every 30 minutes, only after you turn on this text, which is off by default (Options, Scrolling bar);
 - the Winget sources (Microsoft), when you use the Winget or Reinstallation tab;
-- the Windows Update servers (Microsoft), when you ask for a search in the Windows updates tab.
+- the Windows Update servers (Microsoft), when you ask for a search in the Windows updates tab;
+- in the Vulnerabilities tab, during a full scan: `services.nvd.nist.gov` (NVD, United States), which receives the name and version of common software, only after you agree; `www.cisa.gov` and `api.first.org`, to learn which flaws are being exploited (only flaw numbers are sent); `aka.ms` and Microsoft's download servers, for the list of vulnerable drivers (downloaded whole: your drivers are never sent). The tab scans this computer only, and never reads passwords, cookies or browsing history;
+- `github.com` (GitHub), to install or update a module, when you ask for it or if you left automatic updates on.
 
 **Microphone.** The microphone test records five seconds only when you ask for it, plays them back, then deletes the file. The camera test opens the Windows Camera app.
 
@@ -40,7 +42,9 @@ Last updated: 27 December 2026 · [Français](#français) · [Español](#españo
 - `api.github.com` et `github.com` (GitHub), pour télécharger le pilote gratuit PawnIO, seulement après votre accord ; absent de la version du Microsoft Store ;
 - les sites d'actualité choisis pour la barre défilante (Fortinet, Microsoft, Zero Day Initiative et Zataz à l'origine), lus toutes les 30 minutes, seulement si vous activez ce texte, désactivé à l'origine (Options, Barre défilante) ;
 - les sources de Winget (Microsoft), quand vous utilisez l'onglet Winget ou Réinstallation ;
-- les serveurs de Windows Update (Microsoft), quand vous demandez une recherche dans l'onglet Mises à jour Windows.
+- les serveurs de Windows Update (Microsoft), quand vous demandez une recherche dans l'onglet Mises à jour Windows ;
+- dans l'onglet Vulnérabilités, pendant une analyse complète : `services.nvd.nist.gov` (NVD, États-Unis), qui reçoit le nom et la version des logiciels courants, seulement après votre accord ; `www.cisa.gov` et `api.first.org`, pour savoir quelles failles sont exploitées (seuls des numéros de failles sont envoyés) ; `aka.ms` et les serveurs de téléchargement de Microsoft, pour la liste des pilotes vulnérables (téléchargée en entier : vos pilotes ne sont jamais envoyés). L'onglet n'analyse que cet ordinateur et ne lit jamais les mots de passe, les cookies ni l'historique de navigation ;
+- `github.com` (GitHub), pour installer ou mettre à jour un module, à votre demande ou si la mise à jour automatique est active.
 
 **Micro.** Le test du micro enregistre cinq secondes seulement à votre demande, les fait réécouter, puis efface le fichier. Le test de la caméra ouvre l'application Caméra de Windows.
 
@@ -63,7 +67,9 @@ Last updated: 27 December 2026 · [Français](#français) · [Español](#españo
 - `api.github.com` y `github.com` (GitHub), para descargar el controlador gratuito PawnIO, solo tras su acuerdo; no existe en la versión de Microsoft Store;
 - los sitios de noticias elegidos para el texto en movimiento (Fortinet, Microsoft, Zero Day Initiative y Zataz al principio), leídos cada 30 minutos, solo si activa las noticias, desactivadas al principio (Opciones, Texto en movimiento);
 - los orígenes de Winget (Microsoft), cuando usa la pestaña Winget o Reinstalación;
-- los servidores de Windows Update (Microsoft), cuando pide una búsqueda en la pestaña Actualizaciones de Windows.
+- los servidores de Windows Update (Microsoft), cuando pide una búsqueda en la pestaña Actualizaciones de Windows;
+- en la pestaña Vulnerabilidades, durante un análisis completo: `services.nvd.nist.gov` (NVD, Estados Unidos), que recibe el nombre y la versión de los programas habituales, solo tras su acuerdo; `www.cisa.gov` y `api.first.org`, para saber qué fallos se están explotando (solo se envían números de fallos); `aka.ms` y los servidores de descarga de Microsoft, para la lista de controladores vulnerables (se descarga entera: sus controladores nunca se envían). La pestaña analiza solo este equipo y nunca lee contraseñas, cookies ni el historial de navegación;
+- `github.com` (GitHub), para instalar o actualizar un módulo, si lo pide o si la actualización automática está activa.
 
 **Micrófono.** La prueba del micrófono graba cinco segundos solo cuando usted lo pide, los reproduce y después elimina el archivo. La prueba de la cámara abre la aplicación Cámara de Windows.
 
@@ -86,7 +92,9 @@ Last updated: 27 December 2026 · [Français](#français) · [Español](#españo
 - `api.github.com` i `github.com` (GitHub), per baixar el controlador gratuït PawnIO, només després del vostre acord; no existeix a la versió de Microsoft Store;
 - els llocs de notícies triats per al text en moviment (Fortinet, Microsoft, Zero Day Initiative i Zataz al principi), llegits cada 30 minuts, només si activeu les notícies, desactivades al principi (Opcions, Text en moviment);
 - els orígens de Winget (Microsoft), quan feu servir la pestanya Winget o Reinstal·lació;
-- els servidors de Windows Update (Microsoft), quan demaneu una cerca a la pestanya Actualitzacions de Windows.
+- els servidors de Windows Update (Microsoft), quan demaneu una cerca a la pestanya Actualitzacions de Windows;
+- a la pestanya Vulnerabilitats, durant una anàlisi completa: `services.nvd.nist.gov` (NVD, Estats Units), que rep el nom i la versió dels programes habituals, només després del vostre acord; `www.cisa.gov` i `api.first.org`, per saber quines fallades s'estan explotant (només s'envien números de fallades); `aka.ms` i els servidors de baixada de Microsoft, per a la llista de controladors vulnerables (es baixa sencera: els vostres controladors no s'envien mai). La pestanya analitza només aquest equip i no llegeix mai contrasenyes, galetes ni l'historial de navegació;
+- `github.com` (GitHub), per instal·lar o actualitzar un mòdul, si ho demaneu o si l'actualització automàtica està activa.
 
 **Micròfon.** La prova del micròfon enregistra cinc segons només quan ho demaneu, els reprodueix i després suprimeix el fitxer. La prova de la càmera obre l'aplicació Càmera de Windows.
 

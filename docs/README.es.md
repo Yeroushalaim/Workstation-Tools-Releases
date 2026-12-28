@@ -7,7 +7,7 @@
 <h1 align="center">Workstation Tools</h1>
 
 <p align="center"><b>Diagnóstico y reparación de un equipo Windows, con estilo Material Design 3</b><br>
-Versión 2.9.0 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
+Versión 2.10.0 «Maya» · 1.0 «Gernelle»: versión anterior (PowerShell)</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -29,7 +29,7 @@ Workstation Tools reúne en una sola ventana lo necesario para diagnosticar y so
 | Disco del sistema · Tarjeta gráfica | Espacio libre, comprobación solicitada; tarjeta y versión del controlador |
 | Red · Internet · Windows · Licencia · Seguridad | Adaptador activo, acceso a Internet y latencia; activación y última actualización; firewall, antivirus, BitLocker, TPM |
 | Carga en directo | Procesador, memoria, tarjeta gráfica, disco, batería y temperatura, a elegir; se reduce o se separa en una ventana pequeña |
-| Núcleos del procesador · Ventiladores | Carga y frecuencia de cada núcleo; velocidad, temperatura y potencia (se activan en Opciones › Panel) |
+| Procesador · Tarjeta gráfica | Ventilador en su anillo de velocidad, temperatura, carga, núcleos o memoria de vídeo, curva; ventiladores de la caja debajo (se activa en Opciones › Panel) |
 
 Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio de pestaña es inmediato.
 
@@ -60,6 +60,7 @@ Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio 
 | **Internet** | Adaptadores activos (IP, puerta de enlace, DNS, velocidad, MAC) y prueba de acceso |
 | **Wi-Fi** | Conexión actual y redes visibles (señal, canal, banda, seguridad) |
 | **Seguridad** | Firewall, Microsoft Defender u otro antivirus, BitLocker, TPM, arranque seguro, UAC |
+| **Vulnerabilidades** (módulo) | Nota de A a F de este equipo solamente: Windows, programas, controladores, cuentas, protecciones, navegadores, signos de intrusión, copia de seguridad; correcciones reversibles, referencia de seguridad de Microsoft, exportación CSV |
 | **Winget** | Aplicaciones instaladas en columnas, búsqueda, instalación, actualización, desinstalación, detención |
 | **Directivas** | Valores de directiva aplicados (registro) |
 | **Registros** | Eventos críticos, errores y advertencias de los últimos 3 días |
@@ -103,7 +104,7 @@ Todas las lecturas se hacen en segundo plano y se guardan en memoria: el cambio 
 
 ### 🧩 Módulos
 
-Archivos `.dll` colocados en la carpeta `Modules`. Un módulo ausente no aparece en ningún sitio. **Temperaturas**, incluido con la herramienta, lee las temperaturas, los ventiladores y las tensiones. Los sensores del procesador y de la placa base necesitan el controlador gratuito [PawnIO](https://pawnio.eu), que la herramienta propone descargar e instalar. **Temas**, incluido también con la herramienta, añade los temas Blanco y negro, Aluminio y Arcoíris (Opciones › Apariencia). Los módulos se actualizan sin reinstalar la herramienta (Opciones › Actualizaciones). Eliminar el archivo quita el módulo.
+Archivos `.dll` colocados en la carpeta `Modules`. Un módulo ausente no aparece en ningún sitio. **Temperaturas**, incluido con la herramienta, lee las temperaturas, los ventiladores y las tensiones. Los sensores del procesador y de la placa base necesitan el controlador gratuito [PawnIO](https://pawnio.eu), que la herramienta propone descargar e instalar. **Temas**, incluido también con la herramienta, añade los temas Blanco y negro, Aluminio y Arcoíris (Opciones › Apariencia). Los módulos se actualizan sin reinstalar la herramienta (Opciones › Actualizaciones). **Vulnerabilidades**, también incluido, da una nota a la seguridad de este equipo. Cada módulo se desinstala y se reinstala en Opciones › Módulos.
 
 ### ⌨️ Línea de comandos
 
